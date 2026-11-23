@@ -1945,8 +1945,16 @@ textarea {
     }
 
     .service {
-    max-width: 230px;
-    height: 190px;
+    max-width: 240px;
+    height: 240px;
+    padding-top: 20px;
+    }
+    .service__title {
+        max-width: 380px;
+        font-size: 22px;
+    }
+    .service__para {
+        max-width: 350px;
     }
 
     .about__me--title,
@@ -1961,6 +1969,7 @@ textarea {
     .contact__sub-title,
     .feature__project--title,
     .services__subtitle,
+    .service__para,
     .contact__sub-title {
         font-size: 20px;
     }
@@ -1976,7 +1985,7 @@ textarea {
     }
 
     .project__img--wrapper {
-        max-width: 260px;
+        max-width: 300px;
         height: auto;
         width: 100%;
     }
@@ -1987,7 +1996,7 @@ textarea {
     }
 
     .project__name {
-        font-size: 20px;
+        font-size: 26px;
     }
 
     .project__para {

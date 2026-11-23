@@ -983,9 +983,9 @@ li {
 }
 
 .project__container {
-    max-width: 320px;
+    max-width: 340px;
     width: 100%;
-    height: 360px;
+    height: 380px;
     margin-top: 28px;
     padding: 12px;
     background-color: rgb(74, 15, 102, 0.2);
@@ -1036,7 +1036,7 @@ li {
     background-color: rgb(19, 71, 139);
     border: 1px;
     border-radius: 5px;
-    padding: 6px;
+    padding: 8px;
     font-size: 12px;
 }
 
@@ -1136,7 +1136,7 @@ textarea {
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
 }
 
-.contact__btn {
+#send-button {
     background: linear-gradient(135deg, #6a11cb, #2575fc);
     color: white;
     font-size: 18px;
@@ -1148,8 +1148,16 @@ textarea {
     transition: 0.3s;
 }
 
-.contact__btn:hover {
+#send-button:hover {
     box-shadow: 0 0 15px rgba(101, 126, 255, 0.7);
+    cursor: pointer;
+}
+
+#send-button:disabled {
+    cursor: not-allowed;
+}
+
+#send-button:not(:disabled) {
     cursor: pointer;
 }
 
@@ -1541,7 +1549,7 @@ textarea {
     }
 
     .service {
-        max-width: 180px;
+    max-width: 180px;
     }
 
     .technology__title {
@@ -1567,28 +1575,28 @@ textarea {
     .project__container {
     display: flex;
     align-items: flex-start;
-    max-width: 550px;
+    max-width: 590px;
     width: 100%;
-    height: 190px;
+    height: 240px;
     margin-top: 28px;
     padding: 14px;
     gap: 10px;
     }
 
     .project__img--wrapper {
-        max-width: 300px;
-        width: 100%;
-        margin: auto;
+    max-width: 340px;
+    width: 100%;
+    margin: auto;
     }
 
     .project__img {
-        max-width: 100%;
-        height: auto;
+    max-width: 100%;
+    height: auto;
     }
 
     .project__para {
-        font-size: 16px;
-        max-width: 250px;
+    font-size: 16px;
+    max-width: 270px;
     }
 
     .contact__container {
@@ -1653,10 +1661,6 @@ textarea {
 
     .service {
         max-width: 160px;
-    }
-
-    .service__para {
-        
     }
 
     .projects__container {
@@ -1777,7 +1781,7 @@ textarea {
     }
 
     .project__name {
-        font-size: 22px;
+        font-size: 24px;
     }
 
     .project__para {
@@ -1785,10 +1789,7 @@ textarea {
         max-width: 320px;
     }
 
-    .projects__btn {
-        font-size: 14px;
-        padding: 6px 8px;
-    }
+
 
     .contact__container {
     max-width: 400px;
@@ -1850,7 +1851,7 @@ textarea {
         width: 100%;
         }
 
-    .contact__btn {
+    #send-button {
         font-size: 16px;
         padding: 6px 14px;
         margin-top: 20px;
@@ -1894,7 +1895,7 @@ textarea {
     }
 
     .hero__intro {
-    font-size: 42px;
+    font-size: 46px;
     }
 
     .hero__subtitle {
@@ -1910,8 +1911,8 @@ textarea {
     }
 
     .btn {
-        font-size: 14px;
-        padding: 6px 8px;
+    font-size: 16px;
+    padding: 6px 8px;
     }
 
     .profile__img--container {
@@ -1927,25 +1928,25 @@ textarea {
     .services__row,
     .projects__container,
     .contact__container {
-        max-width: 300px;
-        padding: 20px;
+    max-width: 300px;
+    padding: 20px;
     }
 
     .projects__container,
     .contact__container,
     .services__row {
-        padding-bottom: 40px;
+    padding-bottom: 40px;
     }
     .project__list {
-        gap: 4px;
+    gap: 4px;
     }
     .project__container {
-        max-width: 240px;
+    max-width: 240px;
     }
 
     .service {
-        max-width: 230px;
-        height: 170px;
+    max-width: 230px;
+    height: 190px;
     }
 
     .about__me--title,
@@ -1954,27 +1955,35 @@ textarea {
     .services__title,
     .skills__title,
     .contact__header {
-        font-size: 24px;
+        font-size: 30px;
     }
 
     .contact__sub-title,
     .feature__project--title,
     .services__subtitle,
-    
-    .technology__title,
     .contact__sub-title {
+        font-size: 20px;
+    }
+
+    .technology__title {
         font-size: 16px;
     }
 
     .projects__btn {
-        font-size: 12px;
+        font-size: 14px;
         padding: 4px 6px;
+        margin-right: 2px;
     }
 
     .project__img--wrapper {
-        max-width: 240px;
+        max-width: 260px;
         height: auto;
         width: 100%;
+    }
+
+    .project__container {
+        max-width: 270px;
+        height: 390px;
     }
 
     .project__name {
@@ -1982,17 +1991,17 @@ textarea {
     }
 
     .project__para {
-        font-size: 14px;
-        max-width: 230px;   
+        font-size: 16px;
+        max-width: 260px;   
     }
 
-     .form__container {
+    .form__container {
         width: 260px;
         margin-right: 24px;
     }
 
     .contact__para {
-        font-size: 14px;
+        font-size: 16px;
         max-width: 270px;
     }
 

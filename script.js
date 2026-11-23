@@ -34,6 +34,8 @@ function contact(event) {
                 "The email service is temporarily unavailable. Please contact me directly at krist0nian@yahoo.com"
             );
         })
+
+    
 }
 
 function toggleModal() {
@@ -44,3 +46,5 @@ function toggleModal() {
     isModalOpen = true;
     document.body.classList += " modal--open";
 }
+
+AOS.init();
